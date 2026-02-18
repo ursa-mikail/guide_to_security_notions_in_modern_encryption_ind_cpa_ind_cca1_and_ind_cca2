@@ -71,6 +71,7 @@ Same as above, but now envelopes have tamper-evident seals. You can ask me to op
 
 ### CPA (Chosen Plaintext Attack)
 Access: Can encrypt arbitrary messages
+
 IND-CPA: Standard encryption security (AES-CBC, etc.)
 
 ```
@@ -81,6 +82,7 @@ Result: Can't distinguish challenge ciphertext
 
 ### CCA1 (Chosen Ciphertext Attack - "Lunchtime Attack")
 Access: Can decrypt BEFORE seeing challenge, but not after
+
 IND-CCA1: Security against pre-challenge decryption queries
 ```
 Attacker can:
@@ -93,6 +95,7 @@ Named "lunchtime" because attacker has decryption access before challenge (like 
 
 ### CCA2 (Adaptive Chosen Ciphertext Attack)
 Access: Can decrypt anytime EXCEPT the challenge ciphertext
+
 IND-CCA2: Strongest standard notion (what people usually mean by "CCA secure")
 
 ```
