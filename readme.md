@@ -154,6 +154,8 @@ Weakest
 ```
 
 Simple takeaway:
+
 IND-CPA: Randomization prevents pattern matching
+
 IND-CCA: Authentication prevents ciphertext manipulation
 
